@@ -7,6 +7,7 @@ powercfg /change standby-timeout-ac 0
 powercfg /change hibernate-timeout-ac 0
 powercfg /change monitor-timeout-ac 0
 
+rem Run start-kiosk.bat 10 seconds after this user logs in
 schtasks /create /tn "KioskStart" /tr "\"%~dp0start-kiosk.bat\"" /sc onlogon /rl limited /f
 
 echo.
