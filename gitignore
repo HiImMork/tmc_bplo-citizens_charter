@@ -1,3 +1,4 @@
 # For development-purposes only
 .vscode/
 .dev/
+*.log
